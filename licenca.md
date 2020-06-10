@@ -1,4 +1,4 @@
 {
  "roullete":"true",
- "projeto_cnpj_v2":"false"
+ "projeto_cnpj_v2":"true"
 }
