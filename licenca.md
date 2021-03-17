@@ -1,5 +1,5 @@
-{
- "roullete":"true",
- "projeto_cnpj_v2":"true",
- "projeto_airbnb_v1":"true"
-}
+[{
+ "nome": "Luiz Otavio",
+ "email": "luizotavio99@outlook.com",
+ "license":"471b13e28aebf7254cad6bf13a870f73"
+}]
